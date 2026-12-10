@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Gift for Areeba 💗</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(135deg,#fff0f5,#fce4ec,#fff8f0);color:#704653;font-family:Georgia,serif;text-align:center}
+.page{display:none;min-height:100vh;padding:30px 16px;align-items:center;justify-content:center;flex-direction:column;animation:fade .6s}
+.page.active{display:flex}
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.card{width:min(100%,540px);padding:28px 20px;background:#ffffffdf;border:1px solid #e8c5cf;border-radius:25px;box-shadow:0 12px 35px #b8798b26}
+h1{color:#a65370;font-size:29px}
+h2{color:#a65370}
+button{border:1px solid #d8ad87;background:linear-gradient(135deg,#f8dce5,#fff4e9);color:#81475a;padding:12px 24px;border-radius:30px;font-size:16px;margin:8px;cursor:pointer}
+input{padding:14px;border:1px solid #d8a9b8;border-radius:14px;text-align:center;font-size:18px;width:85%;margin:15px}
+.small{font-size:12px;letter-spacing:3px;color:#b58b79}
+.panda{font-size:85px;margin:12px;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.letter{white-space:pre-wrap;text-align:left;overflow-wrap:anywhere;line-height:1.85;font-size:15px}
+.certificate{border:4px double #c9a16c;background:#fffaf5;padding:25px 14px;border-radius:18px}
+.gift{font-size:100px;cursor:pointer;animation:bob 1.5s infinite}
+.layer{font-size:75px;animation:pop .5s}
+@keyframes pop{from{transform:scale(.3)}to{transform:scale(1)}}
+.final-card{padding:35px 18px;background:#fff9f2;border:2px solid #d9b27d;border-radius:20px;font-size:23px;line-height:1.8}
+.hearts{position:fixed;top:-30px;pointer-events:none;animation:fall 5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+
+<section class="page active" id="p1">
+ <div class="card">
+  <div style="font-size:55px">🎀</div>
+  <div class="small">A PRIVATE LITTLE SURPRISE</div>
+  <h1>Special Gift 🎁</h1><h2>for Areeba</h2>
+  <p>Enter your secret password 💗</p>
+  <input id="pass" type="password" placeholder="Enter password">
+  <br><button onclick="unlock()">Unlock ✨</button>
+  <p id="error"></p>
+ </div>
+</section>
+
+<section class="page" id="p2">
+ <div class="card">
+  <div class="panda" id="panda">🐼</div>
+  <h1 id="question">Do you love me? 💗</h1>
+  <button onclick="yes()">YES 💗</button>
+  <button onclick="no()">NO 🙈</button>
+  <p id="pandaText"></p>
+  <button id="pandaNext" style="display:none" onclick="showPage(3)">NEXT 💌</button>
+ </div>
+</section>
+
+<section class="page" id="p3">
+ <div class="card">
+  <div class="small">A LETTER FROM THE HEART</div>
+  <div class="letter">🫶🏻 𝑫𝒐𝒔𝒕𝒊 𝑩𝒂𝒄𝒉𝒂𝒏𝒆 𝑲𝒊 𝑨𝒑𝒑𝒍𝒊𝒄𝒂𝒕𝒊𝒐𝒏 🥹💔
+
+　　　　　𝑻𝒐:
+　𝑴are 𝑷𝒚𝒂𝒓𝒆 𝑫𝒐𝒔𝒕 🫶🏻🤍
+
+𝑱𝒐 𝒎𝒆𝒓𝒊 𝒉𝒂𝒓 𝒃𝒂𝒂𝒕 𝒔𝒖𝒏𝒏𝒆،
+𝒎𝒆𝒓𝒊 𝒔𝒉𝒂𝒓𝒂𝒓𝒂𝒕𝒐𝒏 𝒑𝒂𝒓 𝒉𝒂𝒏𝒔𝒏𝒆
+𝒂𝒖𝒓 𝒎𝒖𝒔𝒉𝒌𝒊𝒍 𝒘𝒂𝒒𝒕 𝒎𝒆 𝒔𝒂𝒂𝒕𝒉 𝒅𝒆𝒏𝒆 𝒘𝒂𝒍𝒆 𝒉𝒂𝒊𝒏 🥹🌸
+
+　　　　　𝑭𝒓𝒐𝒎:
+　𝑨𝒑𝒌e  𝑾𝒐𝒉𝒊 𝑷𝒖𝒓𝒂𝒏i
+　　　𝑺𝒉𝒂𝒓𝒂𝒓𝒕𝒊 𝑫𝒐𝒔𝒕 🙈🫶🏻
+
+　　　　　𝑺𝒖𝒃𝒋𝒆𝒄𝒕:
+“𝑵𝒂𝒓𝒂𝒛𝒈𝒊 𝑲𝒉𝒂𝒕𝒂𝒎 𝑲𝒂𝒓 𝑲𝒆
+　𝑫𝒐𝒔𝒕𝒊 𝑩𝒂𝒄𝒉𝒂𝒏𝒆 𝑲𝒊 𝑷𝒚𝒂𝒓𝒊 𝑺𝒊 𝑨𝒓𝒛” 🥺💌
+
+𝑴𝒆𝒓𝒆 𝑷𝒚𝒂𝒓𝒆 𝑫𝒐𝒔𝒕…… 🫂🤍
+
+𝒀𝒆 𝒅𝒊𝒍 𝒂𝒂𝒑𝒌𝒊 𝒅𝒐𝒔𝒕𝒊 𝒌𝒆
+　“𝑭𝒓𝒊𝒆𝒏𝒅𝒔𝒉𝒊𝒑 𝑫𝒆𝒑𝒂𝒓𝒕𝒎𝒆𝒏𝒕”
+𝒎𝒆 𝒅𝒐𝒃𝒂𝒓𝒂 𝒂𝒑𝒑𝒍𝒚 𝒌𝒂𝒓𝒕𝒂 𝒉𝒂𝒊 🥹🤍
+
+𝑴𝒂𝒏𝒕𝒊 𝒉𝒐𝒐𝒏 𝒎𝒖𝒋𝒉𝒔𝒆 𝒈𝒂𝒍𝒕𝒊 𝒉𝒖𝒊 🥺
+𝑳𝒆𝒌𝒊𝒏 𝒅𝒊𝒍 𝒔𝒆 𝒌𝒂𝒔𝒂𝒎…
+𝒂𝒂𝒑𝒌𝒐 𝒌𝒉𝒐𝒏𝒆 𝒌𝒂 𝒌𝒐𝒊 𝒊𝒓𝒂𝒅𝒂 𝒏𝒂𝒉𝒊 𝒕𝒉𝒂 😭🤍
+
+　　　　　𝑷𝒐𝒔𝒊𝒕𝒊𝒐𝒏 𝑪𝒉𝒂𝒉𝒊𝒚𝒆:
+　“𝑨𝒂𝒑𝒌𝒂 𝑩𝒆𝒔𝒕 𝑫𝒐𝒔𝒕 —
+　　　𝑨𝒍𝒘𝒂𝒚𝒔 & 𝑭𝒐𝒓𝒆𝒗𝒆𝒓” 🫶🏻🤍
+
+　　　　　𝑸𝒖𝒂𝒍𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏:
+𝑨𝒂𝒑𝒌𝒊 𝒏𝒂𝒓𝒂𝒛𝒈𝒊 𝒔𝒂𝒉𝒏𝒂،
+𝒂𝒂𝒑𝒌𝒊 𝒅𝒂𝒂𝒏𝒕 𝒔𝒖𝒏𝒏𝒂،
+𝒂𝒖𝒓 𝒉𝒂𝒓 𝒉𝒂𝒂𝒍 𝒎𝒆 𝒂𝒂𝒑𝒌𝒂 𝒔𝒂𝒂𝒕𝒉 𝒅𝒆𝒏𝒂 🥹🫶🏻
+
+　　　　　𝑬𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒄𝒆:
+𝑨𝒂𝒑𝒌𝒐 𝒉𝒂𝒔𝒂𝒏𝒂،
+𝒂𝒂𝒑𝒌𝒂 𝒎𝒐𝒐𝒅 𝒂𝒄𝒉𝒂 𝒌𝒂𝒓𝒏𝒂،
+𝒂𝒖𝒓 𝒉𝒂𝒓 𝒎𝒖𝒔𝒉𝒌𝒊𝒍 𝒎𝒆
+　𝒂𝒂𝒑𝒌𝒂 𝒔𝒂𝒂𝒕𝒉 𝒏𝒊𝒃𝒉𝒂𝒏𝒂 🤍🥹
+
+𝑲𝒊𝒏𝒅𝒍𝒚 𝒎𝒆𝒓𝒊 𝒚𝒆 𝒄𝒉𝒉𝒐𝒕𝒊 𝒔𝒊 𝒂𝒓𝒛
+　𝒂𝒄𝒄𝒆𝒑𝒕 𝒌𝒂𝒓 𝒍𝒆𝒊𝒏 🥺💌
+
+𝑫𝒐𝒔𝒕𝒊 𝒎𝒆 𝒓𝒐𝒐𝒕𝒉𝒏𝒂 𝒕𝒐 𝒄𝒉𝒂𝒍𝒕𝒂 𝒉𝒂𝒊،
+𝒎𝒂𝒈𝒂𝒓 𝒉𝒂𝒎𝒆𝒔𝒉𝒂 𝒌𝒆 𝒍𝒊𝒚𝒆
+　𝒅𝒐𝒐𝒓 𝒉𝒐 𝒋𝒂𝒏𝒂 𝒂𝒄𝒉𝒉𝒂 𝒏𝒂𝒉𝒊 𝒍𝒂𝒈𝒕𝒂 🥹🤍
+
+　　　　　𝑵𝒂𝒎𝒆: 𝒀𝒐𝒖𝒓 𝑺𝒉𝒂𝒓𝒂𝒓𝒕𝒊 𝑫𝒐𝒔𝒕
+𝑹𝒐𝒍𝒆 𝑵𝒐:𝟎𝟏 👉🏻👈🏻
+𝑪𝒍𝒂𝒔𝒔:𝑨𝒂𝒑𝒌𝒂 𝑫𝒊𝒍 🤍🫶🏻
+𝑻𝒉𝒂𝒏𝒌 𝒀𝒐𝒖 🥹
+　　　𝒀𝒐𝒖𝒓 𝑭𝒐𝒓𝒆𝒗𝒆𝒓 𝑫𝒐𝒔𝒕 🤍
+
+UROOJ FATIMA 💕</div>
+  <button onclick="showPage(4)">NEXT 🌸</button>
+ </div>
+</section>
+
+<section class="page" id="p4">
+ <div class="card certificate">
+  <div style="font-size:45px">🌸 🦋 🌸</div>
+  <div class="small">OFFICIAL FRIENDSHIP CERTIFICATE</div>
+  <h1>Certificate of Friendship</h1>
+  <p>This certificate is lovingly presented to</p>
+  <h1>Areeba 🤍</h1>
+  <p>For being a very special friend.</p>
+  <h2>ALWAYS & FOREVER 🫶🏻</h2>
+  <p>From: UROOJ FATIMA 💕</p>
+ </div>
+ <button onclick="showPage(5)">NEXT ✨</button>
+</section>
+
+<section class="page" id="p5">
+ <div class="card">
+  <div style="font-size:60px">🥺💌</div>
+  <h1>SORRY</h1>
+  <p>Sarkar hamay maaf kardejeye agar ham say koi ghalti hoe hay</p>
+  <button onclick="showPage(6)">NEXT 🎁</button>
+ </div>
+</section>
+
+<section class="page" id="p6">
+ <div class="card">
+  <div class="small">A LITTLE SURPRISE</div>
+  <h1>Special Gift For You 🎁</h1>
+  <p>Tap the gift box to open it!</p>
+  <div class="gift" onclick="openGift()">🎁</div>
+  <p id="giftMessage">Your surprise is waiting...</p>
+  <p id="giftCount"></p>
+  <button id="giftNext" style="display:none" onclick="openGift()">OPEN NEXT 🎀</button>
+ </div>
+</section>
+
+<section class="page" id="p7">
+ <div class="card final-card">
+  🎀💗🎀
+  <h2>Just for you!</h2>
+  Main he aik qeemte tohfa hon apkay leye 😁🤭
+  <p>💌🫶🏻</p>
+ </div>
+</section>
+
+<script>
+function showPage(n){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById('p'+n).classList.add('active');
+ window.scrollTo(0,0);
+}
+function unlock(){
+ if(document.getElementById('pass').value==='1437'){
+  showPage(2);
+ }else{
+  document.getElementById('error').textContent='Wrong password! Try again 💗';
+ }
+}
+function yes(){
+ document.getElementById('panda').textContent='🐼💗';
+ document.getElementById('question').textContent='Yayyy! Panda is so happy! 🥹';
+ document.getElementById('pandaText').textContent='Hehe! 💕';
+ document.getElementById('pandaNext').style.display='inline-block';
+}
+function no(){
+ document.getElementById('panda').textContent='🐼😭';
+ document.getElementById('question').textContent='Noooo! 🥺';
+ document.getElementById('pandaText').textContent='Panda is crying... please try again! 💔';
+ document.getElementById('pandaNext').style.display='none';
+}
+let gifts=0;
+function openGift(){
+ gifts++;
+ const emojis=['🎁','🎀','💝','🎁','🎀'];
+ const messages=[
+ 'A little gift inside! 💗',
+ 'Another surprise! 🥹',
+ 'One more layer! 🎀',
+ 'Almost there! 💌',
+ 'Your final surprise! 💗'
+ ];
+ document.getElementById('giftMessage').innerHTML=
+ '<div class="layer">'+emojis[gifts-1]+'</div>'+messages[gifts-1];
+ document.getElementById('giftCount').textContent='Gift layer '+gifts+' of 5';
+ if(gifts<5){
+  document.getElementById('giftNext').style.display='inline-block';
+  document.getElementById('giftNext').textContent='OPEN NEXT 🎀';
+ }else{
+  document.getElementById('giftNext').textContent='OPEN FINAL CARD 💌';
+  document.getElementById('giftNext').onclick=()=>showPage(7);
+ }
+}
+function flowers(){
+ const symbols=['🌸','💗','🦋','✨'];
+ const el=document.createElement('div');
+ el.className='hearts';
+ el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+ el.style.left=Math.random()*100+'vw';
+ el.style.fontSize=(16+Math.random()*16)+'px';
+ document.body.appendChild(el);
+ setTimeout(()=>el.remove(),5000);
+}
+setInterval(flowers,650);
+</script>
+</body>
+</html>
